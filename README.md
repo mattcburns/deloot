@@ -26,7 +26,13 @@ A lightweight World of Warcraft Forever addon that automatically loots when you 
 
 ## Installation
 
-1. Download the latest `deloot-*.zip` from the [Releases](https://github.com/mattcburns/deloot/releases) page.
+### CurseForge (Recommended)
+
+Install **deloot** directly from [CurseForge](https://www.curseforge.com/wow/addons/deloot) using the CurseForge app or by downloading the latest release zip from the project page.
+
+### Manual (GitHub Releases)
+
+1. Download the latest `deloot-*.zip` from the [GitHub Releases](https://github.com/mattcburns/deloot/releases) page.
 2. Extract the `deloot` folder into your WoW Forever AddOns directory:
    ```
    World of Warcraft/_forever_/Interface/AddOns/deloot
@@ -45,7 +51,7 @@ Releases are packaged automatically via GitHub Actions using [`BigWigsMods/packa
    git tag -a v1.0.0 -m "Release v1.0.0"
    git push origin main --tags
    ```
-3. The **Package and Release** workflow will automatically build and upload `deloot-v1.0.0.zip` to a new GitHub Release (and CurseForge once `CF_API_KEY` and `## X-Curse-Project-ID:` are configured).
+3. The **Package and Release** workflow will automatically build and upload the release zip to [GitHub Releases](https://github.com/mattcburns/deloot/releases) and [CurseForge](https://www.curseforge.com/wow/addons/deloot).
 
 ### Publishing to CurseForge / Wago / WoWInterface
 
