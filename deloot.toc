@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: deloot
+## Notes: Automatically loots disenchantments while leaving your global auto-loot setting untouched.
+## Author: mattcburns
+## Version: 1.0.0
+## X-Website: https://github.com/mattcburns/deloot
+## X-Category: Professions
+## X-License: MIT
+## SavedVariables: delootDB
+
+deloot.lua

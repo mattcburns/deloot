@@ -1,0 +1,8 @@
+<Bindings>
+    <Binding name="DELOOT_TOGGLE" header="DELOOT">
+        deloot_Toggle()
+    </Binding>
+    <Binding name="DELOOT_TOGGLE_SHIFTCLICK" header="DELOOT">
+        deloot_ToggleShiftClick()
+    </Binding>
+</Bindings>
